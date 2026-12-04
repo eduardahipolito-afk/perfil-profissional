@@ -148,12 +148,16 @@ footer{
 }
 
 .fotoclinica{
-    flex: 0 0 600px;
+    display: flex;
     border-radius: 20px;
 }
 
 .fotoclinica img {
-    width: 100%;
+    flex:1;
+    width: 500px;
     border-radius: 20px;
-    margin: 20px;}
+    margin: 10px;
+    text-align: center;
+}
+
 
